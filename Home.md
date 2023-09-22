@@ -20,10 +20,10 @@ Here are some key components and features of the WiX Toolset:
 
 - XML-based Authoring: WiX uses XML files to define the components, files, registry entries, shortcuts, and other elements of an installation package. This approach provides a high level of control and flexibility in defining the installation process.
 
-- Localization: WiX supports localization, allowing developers to create multilingual installers easily. This is essential for software that is distributed to a global audience.
+- Localisation: WiX supports localization, allowing developers to create multilingual installers easily. This is essential for software that is distributed to a global audience.
 
 - Integration with Visual Studio: The WiX Toolset provides extensions for Microsoft Visual Studio, making it easier for developers to create and maintain WiX projects within the Visual Studio development environment.
 
-- Customization: Developers can customize every aspect of the installation process, from the user interface to the behavior of the installer. This level of control is especially valuable when creating complex software installations.
+- Customisation: Developers can customize every aspect of the installation process, from the user interface to the behavior of the installer. This level of control is especially valuable when creating complex software installations.
 
 - Versioning: WiX allows for versioning of installation packages, ensuring that users can upgrade their software seamlessly while maintaining compatibility.
